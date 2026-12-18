@@ -1,147 +1,216 @@
-<!-- ===================== HERO BANNER ===================== -->
 <div align="center">
 
-<!-- Edit the lines= part of this URL to change the typing text (separate lines with ;) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=900&lines=Hi,+I'm+CH.+Ramesh+%F0%9F%91%8B;Aspiring+Full+Stack+Developer;MERN+Stack+Developer;Java+%26+DSA+Enthusiast" alt="Typing SVG" />
+<!-- Animated Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=200&section=header&text=Ramesh&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
-<br/>
+<!-- Typing Animation: edit the lines= part to change the text -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7F7&center=true&vCenter=true&random=false&width=800&height=100&lines=Aspiring+Full+Stack+Developer+%F0%9F%92%BB;MERN+Stack+Developer+%E2%9A%A1;Java+%26+DSA+Enthusiast+%F0%9F%8E%AF;B.Tech+Data+Science+Student+%F0%9F%8E%93;Open+to+Collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=ramesh-chinni&label=Profile%20Views&color=7aa2f7&style=for-the-badge)
+<br>
+
+<!-- Social Links -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/rameshchinni-8588983a3/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5"/>
+  </a>
+  <a href="https://x.com/Rameshchin85952">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000"/>
+  </a>
+  <a href="mailto:rameshchinni133@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836"/>
+  </a>
+  <a href="https://github.com/ramesh-chinni">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717"/>
+  </a>
+</p>
+
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 </div>
 
----
+<!-- About Me Section -->
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
-## 👋 About Me
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> About Me
 
-<!-- Update your bio here -->
-I am a **B.Tech Data Science** student at **Raghu Engineering College** (Class of 2028, CGPA **8.4**), passionate about Full Stack Development and Software Engineering. I enjoy building web applications, learning new technologies, and sharpening my problem-solving skills through Data Structures and Algorithms.
+```javascript
+const ramesh = {
+    fullName: "CH. Ramesh",
+    location: "Vizianagaram, Andhra Pradesh, India 🇮🇳",
+    education: "B.Tech Data Science @ Raghu Engineering College (2028)",
+    cgpa: 8.4,
+    currentFocus: "MERN Stack & DSA 🔭",
+    learning: ["Advanced Java", "Docker", "AWS", "System Design", "Machine Learning"],
+    interests: ["Full Stack Development", "Backend Engineering", "Cloud Technologies"],
+    goal: "SDE at a product-based company by the end of 2027 🎯",
+    lifeLoop: function() {
+        while (alive) {
+            learn();
+            build();
+            solve();
+            repeat();
+        }
+    }
+};
+```
 
-- 📍 Based in **Vizianagaram, Andhra Pradesh, India**
-- 🎓 B.Tech in Data Science, Raghu Engineering College
-- 🎯 Goal: become an **SDE** at a product-based company and land a software development job by the end of 2027
-- 💡 Interests: MERN Stack, DSA, Backend Engineering, Cloud Technologies, Software Development
-- ⚡ Fun fact: I love turning ideas into real-world projects and learning new technologies by building things
+I am a B.Tech Data Science student passionate about Full Stack Development and Software Engineering. I love turning ideas into real-world projects and learning new technologies by building things.
 
----
+<br clear="right"/>
 
-## 🛠️ Tech Stack
+<!-- Wave Line -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- Add or remove badges as your skills grow -->
+<!-- Tech Stack -->
+<h2 align="center">
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px">
+  Tech Arsenal
+</h2>
 
-**Languages**
+<div align="center">
+<table>
+<tr>
+<td valign="top" width="50%">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+#### 🎨 Frontend Magic
 
-**Frontend**
+<div align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</div>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+#### ⚙️ Backend Power
 
-**Backend**
+<div align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</div>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+</td>
+<td valign="top" width="50%">
 
-**Databases**
+#### 🗄️ Database & Cloud
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<div align="center">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</div>
 
-**Tools & Platforms**
+#### 💻 Languages & Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<div align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</div>
 
-**Currently Exploring**
+</td>
+</tr>
+</table>
+</div>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
----
+<!-- Featured Projects -->
+<h2 align="center">🚀 Featured Projects</h2>
 
-## 🚀 Featured Projects
+<!-- Add a GitHub repo link under each project once you have the URLs -->
+<div align="center">
+<table>
+<tr>
+<td valign="top" width="33%">
 
-<!-- Add a GitHub repo link to each project below once you have the URLs -->
-
-### 🛒 MyShop: E-Commerce Web Application
-An e-commerce app where users can browse products, authenticate, manage carts and wishlists, and view their orders.
+### 🛒 MyShop
+E-commerce app where users browse products, authenticate, manage carts and wishlists, and view orders.
 
 **Tech:** React.js · JavaScript · Supabase · HTML · CSS
+
 🔗 [Live Demo](https://myownproject-beta.vercel.app)
 
-### 📇 Contact Manager (my proudest project)
-A full-stack contact management application supporting adding, viewing, editing, and deleting contacts through CRUD operations.
+</td>
+<td valign="top" width="33%">
+
+### 📇 Contact Manager
+Full-stack contact app with add, view, edit and delete (CRUD). My proudest project.
 
 **Tech:** React.js · Node.js · Express.js · MongoDB
 
-### 🛡️ Cyber Shield: Phishing & Scam Detection
-A cybersecurity project that identifies suspicious links and potential online scams using a risk score.
+</td>
+<td valign="top" width="33%">
 
-- Risk score from 0 to 100
-- Safe, Suspicious, and Dangerous classifications
-- Backend API integration
+### 🛡️ Cyber Shield
+Phishing and scam detection with a 0 to 100 risk score and Safe, Suspicious, Dangerous classes. Built at HACKSPRINT 2.0, AITAM, with Team PDR FORGE.
 
-**Tech:** Frontend · Python · FastAPI · SQLite
-🏁 Built at **HACKSPRINT 2.0, AITAM** with Team **PDR FORGE**
+**Tech:** Python · FastAPI · SQLite
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ramesh-chinni&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramesh-chinni&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-
+</td>
+</tr>
+</table>
 </div>
 
----
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 🔥 Streak Stats
+<!-- GitHub Stats Section -->
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ramesh-chinni&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramesh-chinni&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&icon_color=00F7F7&text_color=FFFFFF&count_private=true&include_all_commits=true" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=ramesh-chinni&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7F7&ring=00F7F7&fire=FF6B6B&currStreakLabel=00F7F7" />
 </div>
 
----
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramesh-chinni&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7F7&text_color=FFFFFF" />
+  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramesh-chinni&custom_title=Contribution%20Graph&hide_border=true&bg_color=0D1117&color=00F7F7&line=7B42F6&point=FFFFFF&area=true&area_color=00F7F7" />
+</div>
 
-## 🏆 Achievements
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- Add certifications here when you earn them -->
-- 🏁 Participated in **HACKSPRINT 2.0** at AITAM
-- 🛡️ Built **Cyber Shield** with Team PDR FORGE
-- 🧩 Solved **36 problems** on LeetCode
-- 🎓 Maintaining an **8.4 CGPA** in B.Tech Data Science
+<!-- Achievements, Learning, Collaboration -->
+<div align="center">
+<table>
+<tr>
+<td valign="top" width="33%">
 
----
+#### 🏆 Achievements
 
-## 📚 Currently Learning
+- 🏁 Participated in HACKSPRINT 2.0 at AITAM
+- 🛡️ Built Cyber Shield with Team PDR FORGE
+- 🧩 Solved 36 problems on LeetCode
+- 🎓 8.4 CGPA in B.Tech Data Science
+
+</td>
+<td valign="top" width="33%">
+
+#### 📚 Currently Learning
 
 - ☕ Advanced Java
 - 🧠 Data Structures & Algorithms
-- 🌐 MERN Stack Development
-- 🐳 Docker & Containerization
-- ☁️ AWS Cloud Computing
+- 🌐 MERN Stack
+- 🐳 Docker
+- ☁️ AWS Cloud
 - 🤖 Machine Learning
 - 🏗️ System Design
 
----
+</td>
+<td valign="top" width="33%">
 
-## 🤝 Open to Collaborate On
+#### 🤝 Open to Collaborate On
 
 - 🌍 Open-source projects
 - ⚛️ MERN Stack projects
@@ -151,23 +220,55 @@ A cybersecurity project that identifies suspicious links and potential online sc
 - 💼 Freelance projects
 - 🤖 AI/ML projects
 
----
+</td>
+</tr>
+</table>
+</div>
 
-## 📫 Connect With Me
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- Email below uses gmail.com; double-check it is correct -->
+<!-- Contribution Snake (needs the snake.yml GitHub Action to generate the images) -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramesh-chinni/ramesh-chinni/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramesh-chinni/ramesh-chinni/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/ramesh-chinni/ramesh-chinni/output/github-snake.svg" />
+  </picture>
+</div>
+
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<!-- Dev Quote -->
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rameshchinni-8588983a3/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rameshchin85952)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rameshchinni133@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramesh-chinni)
+### 💭 Random Dev Quote
 
-<br/>
-
-⭐ *If you like my work, consider giving my repositories a star!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7aa2f7&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" />
 
 </div>
 
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<!-- Profile Views & Footer -->
+<div align="center">
+
+### 👁️ Profile Views
+
+<img src="https://komarev.com/ghpvc/?username=ramesh-chinni&style=for-the-badge&color=00F7F7&label=PROFILE+VIEWS" />
+
+<br><br>
+
+<!-- Animated Footer Text -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7F7&center=true&vCenter=true&random=false&width=600&lines=Thanks+for+visiting!+%F0%9F%98%8A;Let's+build+something+amazing!+%F0%9F%9A%80;Open+to+collaborations+%F0%9F%A4%9D;Happy+Coding!+%F0%9F%92%BB%E2%9C%A8" alt="Footer" />
+
+<br>
+
+<!-- Animated Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=120&section=footer&animation=twinkling"/>
+
+</div>
