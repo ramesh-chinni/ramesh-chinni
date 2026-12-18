@@ -271,5 +271,4 @@ Phishing and scam detection with a 0 to 100 risk score and Safe, Suspicious, Dan
 <!-- Animated Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=120&section=footer&animation=twinkling"/>
 
-  
 </div>
